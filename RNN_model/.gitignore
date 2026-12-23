@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+
+# New runs
+Results_new/
+Results_Shuffling_new/
+
+# Raw outputs (too large for GitHub)
+Results_PPCAC-Curve*.pkl
+Results_PPCAC-Dynamics*.pkl
+Results_PPCAC-Selectivity*.pkl
+Results_PPCAC-Pertub_*.pkl
